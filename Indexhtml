@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Ibrahim Shop</title>
+  <style>
+    body {
+      background: #101827;
+      color: white;
+      font-family: Arial;
+      text-align: center;
+      padding: 20px;
+    }
+    h1 { color: orange; }
+    .tip {
+      background: #243247;
+      padding: 15px;
+      margin: 15px;
+      border-radius: 12px;
+    }
+  </style>
+</head>
+<body>
+  <h1>🎮 IBRAHIM SHOP</h1>
+  <h2>PUBG MOBILE TIPS</h2>
+  <p>Become a better PUBG player!</p>
+
+  <div class="tip">
+    <h3>🎯 Aim Tips</h3>
+    <p>Practice your aim every day.</p>
+  </div>
+
+  <div class="tip">
+    <h3>🔥 Pro Tricks</h3>
+    <p>Use cover and smart movement.</p>
+  </div>
+
+  <div class="tip">
+    <h3>🏆 Winning Strategy</h3>
+    <p>Choose your fights carefully.</p>
+  </div>
+</body>
+</html>
